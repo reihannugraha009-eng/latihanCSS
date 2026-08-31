@@ -1,0 +1,45 @@
+/* contoh selector tag */
+ul {
+    font-family: Courier New;
+    font-size: 14px;
+    color: rgb(0, 0, 0);
+}
+
+/* contoh selector class */
+.siswa {
+    font-size: 24px;
+    font-weight: bold;
+    font-family: Helvetica;
+    color: cadetblue;
+    text-align: center;
+}
+
+/* contoh selector class */
+.paragraf {
+    font-size: 24px;
+    font-weight: bold; 
+    font-family: Helvetica; 
+    color: cadetblue; 
+    text-align: center;
+}
+
+/* contoh selector ID */
+#teks {
+    font-size: 18px;
+    text-decoration: highlight;
+    color: cadetblue;
+    text-align: right;
+}
+.gambar{ 
+    width: 25%;
+    height: auto;
+    border: 2px solid black;
+    border-radius: 15px;
+    border-color: rgb(255, 0, 0);
+}
+.gambar:hover{
+    border-color: rgb(0, 255, 0);
+    width: 50%;
+    height: auto;
+    background-color: rgb(255, 0, 0);
+}
